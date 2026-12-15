@@ -25,13 +25,10 @@ This guide helps you optimize Lumo Optimized for your specific hardware, whether
 
 ### Finding the Right Amount
 
-| Setup                     | Recommended RAM |
-| ------------------------- | --------------- |
-| Base modpack, no shaders  | 4 GB            |
-| Base modpack with shaders | 6 GB            |
-| With high-res textures    | 6-8 GB          |
-| Shaders + Voxy LODs       | 6-8 GB          |
-| Maximum quality           | 8-10 GB         |
+| Setup                                     | Recommended RAM |
+| ----------------------------------------- | --------------- |
+| Normal play                               | 4 GB            |
+| Distant Horizons on a large view distance | 6 GB            |
 
 ### How to Change RAM
 
@@ -49,15 +46,19 @@ This guide helps you optimize Lumo Optimized for your specific hardware, whether
 
 ### JVM Arguments
 
-For better performance, use these JVM arguments:
+The pack was tested on Java 25 with these JVM arguments and a minimum of 2 GB / maximum of 6 GB of memory:
 
 ```
--XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1
+-XX:+UseZGC -XX:SoftMaxHeapSize=3G
 ```
 
-These arguments optimize garbage collection for Minecraft.
+ZGC is a low-pause garbage collector, and on Java 25 it is generational by default. `SoftMaxHeapSize` asks it to keep the heap around 3 GB while still allowing it to grow to the maximum when needed.
 
 ## Video Settings
+
+### Pack Defaults
+
+Lumo Optimized ships these video settings: render and simulation distance 8, a 60 FPS cap with VSync, GUI scale 3, particles decreased, biome blend 1, entity shadows off and mipmaps 2. Dynamic FPS drops to 15 FPS when the window is unfocused, and on macOS Retina scaling is off (Cubes Without Borders), which renders 4x fewer pixels.
 
 ### Sodium Settings
 
@@ -105,30 +106,29 @@ Disable animations you don't need:
 | Chunk Updates | Medium |
 | Item Frames   | Low    |
 
-## Voxy Tuning
+## Distant Horizons Tuning
 
-Voxy is up to 10x faster than alternatives while providing excellent LOD rendering.
+Distant Horizons renders far terrain as Level of Detail (LOD) chunks. The pack ships these defaults:
 
-### For Better Performance
+| Setting            | Default                        |
+| ------------------ | ------------------------------ |
+| LOD render radius  | 128 chunks                     |
+| Horizontal quality | Medium                         |
+| Vertical quality   | Medium                         |
+| Worker threads     | 2                              |
+| Cave culling       | On                             |
+| Generic rendering  | Off (LOD clouds, beacon beams) |
 
-| Setting             | Value           |
-| ------------------- | --------------- |
-| LOD Render Distance | 64-128 chunks   |
-| Detail Quality      | Low             |
-| Vertical Quality    | Low             |
-| Threading           | Match CPU cores |
+Generic rendering is off because on macOS it crashes the Distant Horizons renderer; leave it off on a Mac.
 
-### For Better Quality
+**For better performance:** lower the LOD render radius or the horizontal and vertical quality.
 
-| Setting             | Value        |
-| ------------------- | ------------ |
-| LOD Render Distance | 256+ chunks  |
-| Detail Quality      | Medium-High  |
-| Vertical Quality    | Medium       |
-| Compression         | Lower values |
+**For farther views:** raise the LOD render radius, and allocate 6 GB of memory.
+
+**Settings:** Mods → Distant Horizons
 
 <Aside type="tip">
-  LODs are generated as you explore. New chunks won't have LODs until you've
+  LODs build as you explore. New chunks won't have LODs until you've
   walked through them.
 </Aside>
 
@@ -139,7 +139,7 @@ If using shaders, these settings have the biggest impact:
 ### High Impact Settings
 
 1. **Shadow Quality** - Lower this first
-2. **Shadow Distance** - 2-4 chunks is usually enough
+2. **Shadow Distance** - Lower it for better FPS
 3. **Volumetric Fog** - Disable for major FPS gain
 4. **SSAO** - Disable for better performance
 
@@ -177,25 +177,9 @@ See the [Shaders Guide](/lumo-optimized/customization/shaders/) for detailed sha
 
 - Integrated graphics work best without shaders
 - Keep render distance low (8-10)
-- Use Potato shader preset if needed
+- Keep shaders off (press **K** to toggle)
 
 ## Measuring Performance
-
-### Using spark
-
-Run these commands in-game:
-
-```
-/spark profiler start
-```
-
-Play for 30-60 seconds, then:
-
-```
-/spark profiler stop
-```
-
-This generates a report showing what's using the most resources.
 
 ### Key Metrics in F3
 
@@ -215,22 +199,19 @@ This generates a report showing what's using the most resources.
 - Clouds: OFF
 - Particles: Minimal
 - Entity Distance: 50%
-- No LODs or low quality LODs
+- Distant Horizons: low LOD render radius and quality
 
-### Balanced Mode (Good FPS + Visuals)
+### Balanced Mode (Pack Defaults)
 
-- Render Distance: 12
-- Shaders: Low/Medium preset
-- Clouds: Fast
+- Render Distance: 8
+- Shaders: OFF
 - Particles: Decreased
-- Entity Distance: 100%
-- LODs enabled
+- Distant Horizons: 128-chunk LOD render radius, medium quality
 
 ### Quality Mode (Best Visuals)
 
-- Render Distance: 16-20
-- Shaders: High/Ultra preset
+- Render Distance: higher than 8, as your hardware allows
+- Shaders: ON (optional and heavier; see [Shaders](/lumo-optimized/customization/shaders/))
 - Clouds: Fancy
 - Particles: All
-- Entity Distance: 150%
-- High quality LODs
+- Distant Horizons: larger LOD render radius with 6 GB of memory

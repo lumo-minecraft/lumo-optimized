@@ -1,16 +1,17 @@
-filename = 'NaturesCompass-1.21.8-2.2.9-fabric.jar'
-name = "Nature's Compass"
+filename = 'NaturesCompass-26.2-2.5.1-fabric.jar'
+name = 'Natures Compass'
 side = 'both'
 x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.2-2.5.1-fabric'
 
 [download]
-hash = '52dedad2286b6bcba0765d60c7d8825370a35eccd2b4ef1af32f69ae46cb513f35f0911fe82dc24d79baf77cdc9b55d57c1527c0b4a65e28ab12c1a79b79560a'
+hash = '3e596e8cf29f28d2fb827fd8cd1272c7914334f55779f1dcc19df2651dba28a593e2b5178852a55e5114b02e93c276a3b09282d9c174e5e7191ea2c4fc5370f7'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/fPetb5Kh/versions/8YXpOUsV/NaturesCompass-1.21.8-2.2.9-fabric.jar'
+url = 'https://cdn.modrinth.com/data/fPetb5Kh/versions/1X6iEfOy/NaturesCompass-26.2-2.5.1-fabric.jar'
 
 [update.modrinth]
 mod-id = 'fPetb5Kh'
-version = '8YXpOUsV'
+version = '1X6iEfOy'

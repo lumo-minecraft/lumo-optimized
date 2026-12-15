@@ -1,16 +1,17 @@
-filename = 'entityculling-fabric-1.9.4-mc1.21.8.jar'
+filename = 'entityculling-fabric-1.11.3-mc26.2.jar'
 name = 'Entity Culling'
 side = 'client'
 x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.11.3'
 
 [download]
-hash = '88d05f286316246e09083dd4eddf24de3bb2eb0fdaaed2d658f869d5509fba1c9d3f70481851e63a9508e56973027f74b90690a1492921ce4d71a8ac7f7ce8b5'
+hash = '18ca7ea525144dac9474a1b178eb21baf3dcfc182618811dfca535833faece3b4c74eb8ee026c95b6dbabd084b8b3075a51d319de512caedd24595d5dd10cd30'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/NNAgCjsB/versions/XK3Wqd9x/entityculling-fabric-1.9.4-mc1.21.8.jar'
+url = 'https://cdn.modrinth.com/data/NNAgCjsB/versions/uXe0pIaz/entityculling-fabric-1.11.3-mc26.2.jar'
 
 [update.modrinth]
 mod-id = 'NNAgCjsB'
-version = 'XK3Wqd9x'
+version = 'uXe0pIaz'

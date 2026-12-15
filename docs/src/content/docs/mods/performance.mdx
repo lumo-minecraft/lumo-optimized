@@ -59,6 +59,18 @@ FerriteCore reduces Minecraft's memory footprint, allowing more RAM for other th
 
 **Settings:** No configuration needed.
 
+### ModernFix-mVUS
+
+**Load time and memory fixes.**
+
+A fork of ModernFix that adds minor version update support. ModernFix bundles fixes and optimizations that shorten loading and reduce memory use.
+
+### Language Reload
+
+**Faster language loading.**
+
+Reduces load times related to languages and adds fallbacks for missing translations.
+
 ## Rendering Optimization
 
 ### ImmediatelyFast
@@ -73,6 +85,12 @@ Optimizes various rendering systems that Sodium doesn't cover, like HUDs, text r
 - Smoother HUD updates
 - Better map performance
 - Reduced frame time spikes
+
+### Better Block Entities
+
+**Faster block entity rendering.**
+
+Improves framerates by rendering block entities such as chests and signs with a hybrid renderer that works with Sodium.
 
 ### Entity Culling
 
@@ -105,6 +123,26 @@ Extends culling to more game elements like block entities, particles, and other 
 - Reduces unnecessary draw calls
 - Complements Entity Culling
 
+## Loading & Input
+
+### Remove Reloading Screen
+
+**Background resource reloading.**
+
+Makes resource packs load in the background, so you can keep doing other things while they reload.
+
+### FastQuit
+
+**Faster world exits.**
+
+Lets you return to the title screen early while your world is still saving in the background.
+
+### Ixeris
+
+**Smoother input handling.**
+
+Adds buffered raw input and threaded event polling.
+
 ## Background Optimization
 
 ### Dynamic FPS
@@ -122,36 +160,24 @@ When Minecraft is in the background or paused, Dynamic FPS dramatically reduces 
 
 **Settings:** Mods → Dynamic FPS
 
-| Setting              | Recommended     |
-| -------------------- | --------------- |
-| Unfocused FPS        | 1-5 FPS         |
-| Hidden FPS           | 0 FPS           |
-| Pause when unfocused | Your preference |
+Lumo Optimized ships Dynamic FPS so the game drops to **15 FPS** while the window is unfocused.
 
 ## Performance Tips
 
 ### For Maximum FPS
 
 1. Keep shaders disabled
-2. Set render distance to 12-16 chunks
+2. Keep render distance low (the default is 8 chunks)
 3. Disable fancy graphics
 4. Use fast clouds or disable them
 5. Lower entity distance
 
 ### For Balanced Performance
 
-1. Use shader performance presets
-2. Set render distance to 16-24 chunks
-3. Enable Voxy for far views (highly efficient)
-4. Keep default quality settings
+1. Keep the default render distance of 8 chunks, or raise it carefully
+2. Let Distant Horizons handle far views instead of raising render distance
+3. Keep default quality settings
 
 ### Monitoring Performance
-
-Use **spark** (included) to profile your game:
-
-```
-/spark profiler start
-/spark profiler stop
-```
 
 Press **F3** to see real-time FPS and performance metrics.

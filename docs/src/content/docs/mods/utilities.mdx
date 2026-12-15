@@ -21,19 +21,19 @@ Talk to nearby players using your microphone. Perfect for multiplayer servers an
 - Push-to-talk or voice activation
 - Volume controls per player
 
-**Default Key:** **V** (push to talk)
+**Default Keys:**
+| Key | Action |
+|-----|--------|
+| **V** | Voice chat menu |
+| **M** | Mute microphone |
+| **N** | Disable voice chat |
+| **H** | Hide voice chat icons |
 
-**Settings:** Mods → Simple Voice Chat
+**Settings:** Mods → Simple Voice Chat, or press **V**
 
 <Aside type="caution">
 Voice chat only works on servers that have Simple Voice Chat installed. It won't work on vanilla servers.
 </Aside>
-
-| Setting | Recommended |
-|---------|-------------|
-| Activation | Push to Talk |
-| Voice Distance | 48 blocks |
-| Microphone | Your preferred input |
 
 ### CraftPresence
 **Discord Rich Presence.**
@@ -46,7 +46,12 @@ Shows your Minecraft activity in Discord, including what server you're playing o
 - Custom status messages
 - Dimension display
 
-**Settings:** Mods → CraftPresence
+**Settings:** Mods → CraftPresence, or press **`** (grave)
+
+### e4mc
+**Share your world over the internet.**
+
+Open a LAN world to anyone, anywhere, without setting up port forwarding.
 
 ## Storage
 
@@ -64,7 +69,7 @@ Craftable backpacks that provide additional inventory space you can carry with y
 
 **Crafting:** Check the recipe in-game
 
-**Usage:** Place backpack or wear it and press **B** to open
+**Usage:** Place the backpack or wear it and press **B** to open its inventory. Press **R** to cycle the backpack's tools.
 
 <Aside type="tip">
 Backpacks can be placed in the world as blocks or worn on your back!
@@ -87,26 +92,7 @@ If you use WorldEdit on a server, this mod shows your selection visually with a 
 This is a client-side visualization only. You need WorldEdit installed on the server to actually use WorldEdit commands.
 </Aside>
 
-## Debugging & Profiling
-
-### spark
-**Performance profiler.**
-
-A powerful profiling tool to analyze performance issues and find lag sources.
-
-**Commands:**
-```
-/spark profiler start    - Start profiling
-/spark profiler stop     - Stop and view results
-/spark health           - Show server health
-/spark tps              - Show TPS information
-```
-
-**When to Use:**
-- Experiencing lag or low FPS
-- Want to optimize your modpack
-- Debugging performance issues
-- Analyzing server performance
+## Debugging
 
 ### Crash Assistant
 **Better crash handling.**
@@ -138,6 +124,15 @@ Removes the chat reporting feature added in 1.19.1, preventing reports and signa
 Some servers require chat signatures. If you can't connect, check No Chat Reports settings.
 </Aside>
 
+## Pack Defaults
+
+### Config Manager
+**Default configs that respect your changes.**
+
+Config Manager lets the modpack ship configuration files without overwriting your preferences. Lumo Optimized keeps its defaults in `config/modpack_defaults/`, and Config Manager copies them into place only for files that don't exist yet, so your changes are never overwritten.
+
+**Settings:** Mods → Config Manager has buttons to update to, or reset to, the modpack's configs.
+
 ## Included Libraries
 
 These mods are dependencies required by other mods:
@@ -146,20 +141,12 @@ These mods are dependencies required by other mods:
 |---------|---------|
 | Fabric API | Most mods |
 | Fabric Language Kotlin | Kotlin-based mods |
-| Cloth Config | Configuration menus |
+| Cloth Config API | Configuration menus |
 | YACL | Configuration menus |
-| MidnightLib | Various mods |
-| Puzzles Lib | Puzzle, animations |
-| Cardinal Components API | Data storage |
-| LibIPN | Inventory Profiles Next |
+| libIPN | Inventory Profiles Next |
 | UniLib | Various mods |
 | Forge Config API Port | Forge-style configs |
-| Placeholder API | Text placeholders |
-| YOSBR | Default configurations |
-
-### About YOSBR
-
-YOSBR (Your Options Shall Be Respected) allows modpacks to ship with default configuration files that only apply if you don't have existing settings. This is how Lumo Optimized provides pre-configured defaults without overwriting your preferences.
+| Text Placeholder API | Text placeholders |
 
 ## Summary
 
@@ -167,8 +154,9 @@ YOSBR (Your Options Shall Be Respected) allows modpacks to ship with default con
 |-----|-------------|
 | Simple Voice Chat | Multiplayer communication |
 | CraftPresence | Discord integration |
+| e4mc | Sharing a LAN world |
 | Traveler's Backpack | Extra storage |
 | WorldEdit CUI | Building visualization |
-| spark | Performance debugging |
 | Crash Assistant | Crash analysis |
 | No Chat Reports | Privacy |
+| Config Manager | Pack default configs |

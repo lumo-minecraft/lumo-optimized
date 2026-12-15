@@ -1,16 +1,17 @@
-filename = 'voicechat-fabric-1.21.8-2.6.7.jar'
+filename = 'voicechat-fabric-2.6.22+26.2.jar'
 name = 'Simple Voice Chat'
 side = 'both'
 x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-2.6.22+26.2'
 
 [download]
-hash = '1b2560992a644b812747ab103f5ab4642f7a1f913ad0612844a1d29d7e75e503d1754438ad93c56c03affa354c32d031349e921c21bcfa2bce718ddb6b90d2c2'
+hash = 'eb45e75e8b031f3bb27e178ed44fd7b78ba681f077f5972e170726b4837146efd49c7b67d63a95ec4ce87e5672cf76bed85ac8fa7790a9e7ff7309a6c3f424ee'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/9eGKb6K1/versions/1pQxrQRi/voicechat-fabric-1.21.8-2.6.7.jar'
+url = 'https://cdn.modrinth.com/data/9eGKb6K1/versions/DKSq5wO6/voicechat-fabric-2.6.22%2B26.2.jar'
 
 [update.modrinth]
 mod-id = '9eGKb6K1'
-version = '1pQxrQRi'
+version = 'DKSq5wO6'

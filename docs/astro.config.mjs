@@ -5,13 +5,13 @@ import starlightThemeRapide from 'starlight-theme-rapide';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://lucasilverentand.github.io',
+	site: 'https://lumo-minecraft.github.io',
 	base: '/lumo-optimized',
 	integrations: [
 		starlight({
 			plugins: [starlightThemeRapide()],
 			title: 'Lumo Optimized',
-			description: 'A performance-focused Fabric modpack for Minecraft 1.21.8 with quality-of-life improvements, optimized rendering, and beautiful visuals.',
+			description: 'A performance-focused Fabric modpack for Minecraft 26.2 with quality-of-life improvements, optimized rendering, and beautiful visuals.',
 			logo: {
 				src: './src/assets/icon.png',
 			},

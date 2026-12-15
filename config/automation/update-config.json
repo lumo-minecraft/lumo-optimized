@@ -2,7 +2,7 @@
   "updateFrequency": "daily",
   "updateSchedule": "0 2 * * *",
   "minecraftVersions": {
-    "track": ["1.21.x", "1.20.x"],
+    "track": ["26.2"],
     "autoCreateBranch": false
   },
   "modUpdates": {

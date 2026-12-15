@@ -1,17 +1,14 @@
 name = "Lumo Optimized"
 author = "Luca Silverentand"
 version = "1.1.0"
-description = "A performance-focused Fabric modpack for Minecraft 1.21.8 optimized for low-end devices, integrated graphics, and older hardware."
+description = "A performance-focused Fabric modpack for Minecraft 26.2, tuned for low-end devices, integrated graphics and fanless laptops."
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9c549bb5aa97315a1d0de6e01be48405236d73564af19b8ccb0b830bceb28cbf"
+hash = "18bc0fc423251c79521d36d8c448a693155010673cae5b0ddd5dbad129aacb82"
 
 [versions]
-fabric = "0.18.2"
-minecraft = "1.21.8"
-
-[options]
-acceptable-game-versions = ["1.21.3", "1.21.4", "1.21.5", "1.21.6", "1.21.7"]
+fabric = "0.20.1"
+minecraft = "26.2"

@@ -13,7 +13,7 @@ Lumo Optimized is a Fabric modpack that focuses on performance optimization, vis
 
 ### What Minecraft versions are supported?
 
-The modpack is built for **Minecraft 1.21.8** and is compatible with 1.21.3-1.21.8.
+Only **Minecraft 26.2** is supported, with Fabric Loader 0.20.1. Earlier Minecraft versions are not supported.
 
 ### Do I need OptiFine?
 
@@ -25,7 +25,7 @@ Yes, completely free. All included mods are open source or freely distributable.
 
 ### Can I use this on servers?
 
-Yes! All mods are client-side, so you can join any vanilla or Fabric server. Some features (like voice chat) require server-side mods.
+Yes! Most mods are client-side, so you can join vanilla and Fabric 26.2 servers. Some features (like voice chat) only work when the server has the mod too.
 
 ## Installation
 
@@ -38,13 +38,12 @@ Yes! All mods are client-side, so you can join any vanilla or Fabric server. Som
 
 ### How much RAM do I need?
 
-- **Minimum:** 4 GB allocated
-- **Recommended:** 6 GB allocated
-- **With shaders:** 8 GB allocated
+- **Recommended:** 4 GB allocated
+- **With Distant Horizons on a large view distance:** 6 GB allocated
 
 ### What Java version is required?
 
-Java 21 or higher. Most launchers handle this automatically.
+Java 25. Prism Launcher and the Modrinth App download it automatically.
 
 ## Performance
 
@@ -53,7 +52,7 @@ Java 21 or higher. Most launchers handle this automatically.
 Common causes:
 
 1. Shaders enabled (disable for major FPS boost)
-2. Render distance too high (try 12 chunks)
+2. Render distance too high (the default is 8 chunks)
 3. Not enough RAM allocated
 4. Outdated GPU drivers
 
@@ -71,7 +70,7 @@ Subsequent launches will be much faster.
 
 ### How do I enable shaders?
 
-Options → Video Settings → Shader Packs → Select Photon Shaders → Apply
+Press **K** to toggle shaders. To pick a pack: Options → Video Settings → Shader Packs → Select ComplementaryUnbound_r5.10.1.zip → Apply. Shaders are optional and heavier than the default setup.
 
 ## Features
 
@@ -79,21 +78,21 @@ Options → Video Settings → Shader Packs → Select Photon Shaders → Apply
 
 Hold **C** to zoom. You can configure this in Zoomify's settings.
 
-### How do I open the map?
+### Is there a world map?
 
-Press **M** for the full world map. The minimap is always visible in the corner.
+No. Xaero's World Map has been removed; Xaero's Minimap is always visible in the corner. Press **Z** to enlarge it, **Y** for its settings, **J** for a new waypoint and **U** for the waypoints list.
 
 ### How do I sort my inventory?
 
-Press **R** with your inventory open. You can also middle-click to lock slots.
+Inventory Profiles Next handles sorting; its controls and keys are in Mods → Inventory Profiles Next. (**R** is Traveler's Backpack's tool cycle key.)
 
 ### How do I use voice chat?
 
-Press **V** (push-to-talk). Voice chat only works on servers with Simple Voice Chat installed.
+Press **V** to open the voice chat menu, **M** to mute your microphone, **N** to disable voice chat and **H** to hide voice icons. Voice chat only works on servers with Simple Voice Chat installed.
 
 ### Why can't I see far terrain?
 
-Voxy generates LODs as you explore. Walk around and the view distance will extend over time. You can also use `/voxy import world` to generate LODs from existing chunks.
+Distant Horizons builds LODs as you explore. Walk around and the view distance will extend over time, up to the default 128-chunk LOD render radius.
 
 ## Customization
 
@@ -133,13 +132,13 @@ This is a standalone modpack. Merging modpacks is not recommended.
 
 ### Is this compatible with vanilla worlds?
 
-Yes! Your vanilla worlds will work perfectly. You may see LOD generation from Voxy as you explore.
+Yes! Worlds from vanilla Minecraft 26.2 work. Distant Horizons builds LODs as you explore them. Back up worlds from older Minecraft versions before opening them.
 
 ## Multiplayer
 
 ### Can I join vanilla servers?
 
-Yes, all mods are client-side.
+Yes. Most mods are client-side; features such as voice chat need the mod on the server.
 
 ### Why doesn't voice chat work on some servers?
 
@@ -166,7 +165,7 @@ See the [Troubleshooting Guide](/lumo-optimized/guides/troubleshooting/).
 
 ### Shaders show a black screen
 
-Wait for compilation (1-5 minutes first time), or press F3+R to reload. If stuck, see troubleshooting guide.
+Wait for compilation on first use, or press **K** to turn shaders off. If stuck, see the troubleshooting guide.
 
 ### Some textures are missing
 
@@ -174,7 +173,7 @@ Ensure resource packs are enabled. Options → Resource Packs → Move packs to 
 
 ### My settings keep resetting
 
-Your settings should persist. If they don't, check that your instance folder has write permissions.
+Your settings should persist: Config Manager only applies the pack's defaults to config files that don't exist yet. If they don't persist, check that your instance folder has write permissions. To go back to the pack's defaults on purpose, use the reset button in Mods → Config Manager.
 
 ## Updates
 
@@ -191,7 +190,7 @@ Generally no. We maintain compatibility. Always backup worlds before updating.
 
 ### How often is it updated?
 
-We update when mods release important updates or new Minecraft versions. Check GitHub for releases.
+We update when mods release important updates. Check GitHub for releases.
 
 ## Contributing
 

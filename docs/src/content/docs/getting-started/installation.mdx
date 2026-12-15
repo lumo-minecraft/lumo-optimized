@@ -95,11 +95,12 @@ Get the latest release from [GitHub Releases](https://github.com/lumo-minecraft/
 
 For the best experience, allocate the right amount of RAM:
 
-| Usage                               | Recommended RAM |
-| ----------------------------------- | --------------- |
-| Without shaders                     | 4-6 GB          |
-| With shaders                        | 6-8 GB          |
-| With shaders + high render distance | 8-10 GB         |
+| Usage                                         | Recommended RAM |
+| --------------------------------------------- | --------------- |
+| Normal play                                   | 4 GB            |
+| Distant Horizons on a large view distance     | 6 GB            |
+
+The pack was tested with a minimum of 2 GB and a maximum of 6 GB on Java 25. See [Performance Tuning](/lumo-optimized/customization/performance-tuning/) for the tested JVM arguments.
 
 ### How to Change RAM in Prism Launcher
 
@@ -116,11 +117,7 @@ For the best experience, allocate the right amount of RAM:
 
 ## Java Requirements
 
-Lumo Optimized requires **Java 21** or higher. Most launchers will handle this automatically, but if you need to install Java manually:
-
-- [Adoptium Temurin 21](https://adoptium.net/) (Recommended)
-- [Oracle Java 21](https://www.oracle.com/java/technologies/downloads/)
-- [GraalVM 21](https://www.graalvm.org/) (For potential performance gains)
+Lumo Optimized runs on Minecraft 26.2 with Fabric Loader 0.20.1, which requires **Java 25**. Prism Launcher and the Modrinth App download the right Java automatically. If your launcher does not, install Java 25 manually, for example [Adoptium Temurin](https://adoptium.net/).
 
 ## Next Steps
 

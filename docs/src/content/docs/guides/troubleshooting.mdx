@@ -14,12 +14,12 @@ Having issues? This guide covers common problems and their solutions.
 **Symptoms:** Game fails to start, Java errors
 
 <Steps>
-  1. Ensure Java 21 is installed 2. In Prism Launcher: Settings → Java →
-  Auto-detect 3. Or manually select your Java 21 installation 4. Try launching
-  again
+  1. Ensure Java 25 is used (Prism Launcher and the Modrinth App download it
+  automatically) 2. In Prism Launcher: Settings → Java → Auto-detect 3. Or
+  manually select your Java 25 installation 4. Try launching again
 </Steps>
 
-**Get Java 21:** [Adoptium Temurin](https://adoptium.net/)
+**Get Java 25:** [Adoptium Temurin](https://adoptium.net/)
 
 ### Not Enough Memory
 
@@ -27,7 +27,8 @@ Having issues? This guide covers common problems and their solutions.
 
 <Steps>
   1. Edit instance → Settings → Java 2. Increase Maximum memory allocation 3.
-  Recommended: 4-6 GB 4. Don't exceed 50% of your total RAM
+  Recommended: 4 GB, or 6 GB with Distant Horizons on a large view distance
+  4. Don't exceed 50% of your total RAM
 </Steps>
 
 ### Missing Libraries
@@ -46,9 +47,9 @@ Having issues? This guide covers common problems and their solutions.
 
 **Quick fixes:**
 
-1. Lower render distance (8-12 chunks)
+1. Lower render distance (the default is 8 chunks)
 2. Disable shaders
-3. Allocate more RAM (up to 6-8 GB)
+3. Allocate more RAM (up to 6 GB)
 4. Close other applications
 
 **See:** [Performance Tuning Guide](/lumo-optimized/customization/performance-tuning/)
@@ -59,7 +60,7 @@ Having issues? This guide covers common problems and their solutions.
 
 | Cause              | Solution                      |
 | ------------------ | ----------------------------- |
-| Garbage collection | Use recommended JVM arguments |
+| Garbage collection | Use the [tested JVM arguments](/lumo-optimized/customization/performance-tuning/#jvm-arguments) |
 | Chunk loading      | Lower simulation distance     |
 | Shader compilation | Wait for initial compile      |
 | World generation   | Wait for chunks to generate   |
@@ -77,13 +78,13 @@ Having issues? This guide covers common problems and their solutions.
 
 <Steps>
   1. Update GPU drivers 2. Check GPU supports OpenGL 4.6 3. Try a different
-  shader pack 4. Disable Voxy temporarily
+  shader pack 4. Lower the Distant Horizons LOD render radius temporarily
 </Steps>
 
 ### Black Screen with Shaders
 
 <Steps>
-  1. Wait 1-2 minutes (compilation) 2. Press **F3+R** to reload shaders 3. Try
+  1. Wait 1-2 minutes (compilation) 2. Press **K** to turn shaders off 3. Try
   pressing **Escape** 4. Force-quit and disable shaders via config
 </Steps>
 
@@ -103,19 +104,16 @@ Having issues? This guide covers common problems and their solutions.
 
 ## Mod-Specific Issues
 
-### Voxy
+### Distant Horizons
 
-**LODs not generating:**
+**LODs not appearing:**
 
-- They generate as you explore
-- Try `/voxy import world` command
-- Ensure enough RAM allocated
+- LODs build as you explore; visit an area first
+- Ensure enough RAM is allocated (6 GB for a large view distance)
 
-**LOD gaps or holes:**
+**Crashes on macOS:**
 
-- Normal during generation
-- Revisit area to regenerate
-- Check Voxy settings
+- Keep Distant Horizons' generic rendering (LOD clouds and beacon beams) off. The pack ships it off because on macOS it crashes the Distant Horizons renderer.
 
 ### Voice Chat Not Working
 
@@ -127,22 +125,21 @@ Having issues? This guide covers common problems and their solutions.
 
 1. Check microphone is connected
 2. Verify mic is selected in mod settings
-3. Test with **V** key (push-to-talk)
+3. Press **V** to open the voice chat menu and check you are not muted (**M**) or disabled (**N**)
 4. Check system volume mixer
 
-### Xaero's Maps
+### Xaero's Minimap
 
 **Waypoints not showing:**
 
-- Press **U** to toggle waypoints
-- Check waypoint visibility settings
+- Press **U** to open the waypoints list
+- Check waypoint visibility settings (**Y** opens minimap settings)
 - Ensure you're in the right dimension
 
-**Map not updating:**
+**Map looks wrong:**
 
 - Cave mode may be enabled
-- Check map settings
-- Try **Shift+M** to refresh
+- Check minimap settings with **Y**
 
 ## Server Connection Issues
 
@@ -150,7 +147,7 @@ Having issues? This guide covers common problems and their solutions.
 
 | Issue            | Solution                       |
 | ---------------- | ------------------------------ |
-| Version mismatch | Ensure server is 1.21.x        |
+| Version mismatch | Ensure server is 26.2          |
 | Mods required    | Server may need specific mods  |
 | Chat signatures  | Check No Chat Reports settings |
 | Firewall         | Allow Java through firewall    |
@@ -196,9 +193,12 @@ Look for:
 
 ### Reset Specific Mod Config
 
+Open **Mods** → **Config Manager** and use its button to reset to the modpack's configs. Or reset one mod by hand:
+
 <Steps>
-  1. Close Minecraft 2. Open `.minecraft/config/` 3. Delete the folder/file for
-  that mod 4. Launch game (defaults will regenerate)
+  1. Close Minecraft 2. Open `.minecraft/config/` 3. Delete the file or folder
+  for that mod 4. Launch game (Config Manager restores the pack's default, or
+  the mod regenerates its own)
 </Steps>
 
 ### Full Config Reset

@@ -5,7 +5,7 @@ description: Mods that improve your Minecraft experience without changing gamepl
 
 import { Aside } from '@astrojs/starlight/components';
 
-These mods enhance your Minecraft experience with useful features that don't change core gameplay. From maps to inventory management, these additions make playing more enjoyable.
+These mods enhance your Minecraft experience with useful features that don't change core gameplay. From the minimap to inventory management, these additions make playing more enjoyable.
 
 ## Navigation
 
@@ -21,20 +21,17 @@ Adds a minimap to your HUD showing nearby terrain, entities, and waypoints.
 - Death point markers
 - Cave mode
 
-**Default Key:** Press **M** to open settings
+**Default Keys:**
+| Key | Action |
+|-----|--------|
+| **J** | New waypoint |
+| **U** | Waypoints list |
+| **Y** | Minimap settings |
+| **Z** | Enlarge minimap |
 
-### Xaero's World Map
-**Full-screen world map.**
-
-A complete world map that fills in as you explore, with teleportation support (in creative/with cheats).
-
-**Key Features:**
-- Auto-mapping as you explore
-- Shared waypoints with minimap
-- Coordinate display
-- Biome overlay
-
-**Default Key:** Press **M** (hold) or configure separately
+<Aside>
+There is no full-screen world map in this version of the pack; Xaero's World Map has been removed.
+</Aside>
 
 ### Nature's Compass
 **Find any biome.**
@@ -45,41 +42,10 @@ A craftable compass that points you toward any biome you're searching for.
 
 **Usage:** Right-click to open biome selection
 
-## Information & Tooltips
-
-### Jade
-**Know what you're looking at.**
-
-Shows information about blocks and entities when you look at them. Health, inventory contents, growth stages, and more.
-
-**Features:**
-- Block information
-- Entity health bars
-- Container previews
-- Crop growth stages
-- Mod-specific info
-
-**Settings:** Middle-click on any block to configure
-
-<Aside type="tip">
-Jade can be configured per-block-type. Don't want to see certain info? Disable it!
-</Aside>
-
-### AppleSkin
-**Understand your hunger.**
-
-Shows how much hunger and saturation food will restore before you eat it.
-
-**Features:**
-- Food value preview
-- Saturation overlay
-- Exhaustion visualization
-- Health regeneration preview
-
 ### Better Mount HUD
 **Improved mount interface.**
 
-When riding horses, shows the mount's health, jump bar, and your hunger simultaneously.
+Improves the in-game HUD while you ride a mount.
 
 ## Inventory Management
 
@@ -89,18 +55,13 @@ When riding horses, shows the mount's health, jump bar, and your hunger simultan
 Powerful inventory management with sorting, auto-refill, and profiles.
 
 **Key Features:**
-- One-click inventory sorting
+- Inventory sorting
 - Locked slots
 - Auto-refill hotbar items
 - Inventory profiles
 - Move matching items
 
-**Default Keys:**
-| Key | Action |
-|-----|--------|
-| **R** | Sort inventory |
-| **Scroll** in inventory | Move items |
-| **Middle-click** | Lock slot |
+**Settings:** Mods → Inventory Profiles Next (sorting controls and keys are configured here)
 
 ### Controlify
 **Full controller support.**
@@ -115,7 +76,7 @@ Play Minecraft with a controller! Full button mapping and vibration support.
 
 **Settings:** Mods → Controlify
 
-## Visual Improvements
+## Interface & Options
 
 ### Mod Menu
 **Configure all your mods.**
@@ -151,49 +112,67 @@ A smooth, customizable zoom feature.
 - Cinematic camera while zooming
 
 ### Cubes Without Borders
-**True borderless windowed.**
+**Borderless fullscreen.**
 
-Removes the window border in windowed mode for a cleaner look.
+Lets you play Minecraft in a borderless fullscreen window. On macOS, the pack also uses it to turn Retina scaling off, which renders 4x fewer pixels.
 
-### Smooth Scroll
-**Smooth list scrolling.**
+### Smooth Scrolling
+**Smooth scrolling everywhere.**
 
-Makes scrolling in menus smooth instead of jumping item by item.
-
-### Smooth GUI
-**Animated menus.**
-
-Adds smooth animations when opening and closing menus.
+Customize the scrolling smoothness or speed in places like chat, the hotbar and the creative screen.
 
 ### Paginated Advancements
 **Better advancement screen.**
 
 Reorganizes the advancement screen to be more readable with pagination.
 
-## Debugging & Info
+### More Chat History
+**Longer chat history.**
+
+Increases the maximum length of the chat history.
+
+### Main Menu Credits
+**Title screen information.**
+
+Adds information to the title screen.
+
+### Renice Shot
+**High-resolution screenshots.**
+
+Takes high-resolution screenshots. Press **F9** to take a 4K screenshot.
+
+## Bug Fixes
 
 ### Debugify
 **Fix vanilla bugs.**
 
-Fixes numerous vanilla Minecraft bugs that Mojang hasn't addressed.
-
-**Examples of fixes:**
-- MC-26757: Vision is impaired in water
-- MC-122477: Wrong position of lead attachment point
-- MC-145929: Beds too dark
+Fixes numerous vanilla Minecraft bugs found on Mojang's bug tracker.
 
 <Aside>
 Debugify only fixes bugs - it doesn't change intended game behavior.
 </Aside>
 
-## Recommended Keybinds
+## Keybinds
 
-Here's a summary of the most useful keys:
+Here's a summary of the pack's keys:
 
 | Key | Action | Mod |
 |-----|--------|-----|
-| **R** | Sort inventory | Inventory Profiles Next |
+| **K** | Toggle shaders | Iris |
 | **C** | Zoom | Zoomify |
-| **M** | Open map | Xaero's World Map |
-| **Middle-click** | Lock slot / Jade settings | Various |
+| **B** | Open backpack inventory | Traveler's Backpack |
+| **R** | Cycle backpack tool | Traveler's Backpack |
+| **J** | New waypoint | Xaero's Minimap |
+| **U** | Waypoints list | Xaero's Minimap |
+| **Y** | Minimap settings | Xaero's Minimap |
+| **Z** | Enlarge minimap | Xaero's Minimap |
+| **V** | Voice chat menu | Simple Voice Chat |
+| **M** | Mute microphone | Simple Voice Chat |
+| **N** | Disable voice chat | Simple Voice Chat |
+| **H** | Hide voice chat icons | Simple Voice Chat |
+| **F9** | 4K screenshot | Renice Shot |
+| **`** (grave) | CraftPresence config | CraftPresence |
+| **I** / **X** | Save / load creative hotbar | Vanilla |
 | **F3** | Debug screen | Vanilla |
+
+Change any of these in **Options** → **Controls** → **Key Binds**.
