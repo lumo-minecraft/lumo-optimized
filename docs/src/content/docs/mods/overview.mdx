@@ -3,28 +3,29 @@ title: Mods Overview
 description: Complete list of all mods included in Lumo Optimized
 ---
 
-import { Card, CardGrid } from "@astrojs/starlight/components";
+import { Aside, Card, CardGrid } from "@astrojs/starlight/components";
 
-Lumo Optimized includes over 50 carefully selected mods organized into four categories. Each mod is chosen for its quality, compatibility, and contribution to the overall experience.
+Lumo Optimized includes 59 carefully selected mods for Minecraft 26.2 (Fabric Loader 0.20.1), organized into four categories plus libraries. Each mod is chosen for its quality, compatibility, and contribution to the overall experience.
 
 ## Categories
 
 <CardGrid>
   <Card title="Performance" icon="rocket">
-    7 mods focused on FPS optimization, memory reduction, and faster loading
+    13 mods focused on FPS optimization, memory reduction, and faster loading
     times. [View Performance Mods](/lumo-optimized/mods/performance/)
   </Card>
   <Card title="Visual Enhancements" icon="star">
-    12+ mods for shaders, animations, connected textures, and improved graphics.
+    14 mods for LODs, shaders, dynamic lights, connected textures, and
+    OptiFine-format resource pack features.
     [View Visual Mods](/lumo-optimized/mods/visual/)
   </Card>
   <Card title="Quality of Life" icon="puzzle">
-    15+ mods adding minimaps, tooltips, inventory management, and convenience
-    features. [View QoL Mods](/lumo-optimized/mods/qol/)
+    16 mods adding a minimap, inventory management, zoom, screenshots, and
+    convenience features. [View QoL Mods](/lumo-optimized/mods/qol/)
   </Card>
   <Card title="Utilities" icon="setting">
-    5+ mods for voice chat, extra storage, debugging, and more. [View Utility
-    Mods](/lumo-optimized/mods/utilities/)
+    8 mods for voice chat, extra storage, LAN sharing, crash reports, and
+    default configs. [View Utility Mods](/lumo-optimized/mods/utilities/)
   </Card>
 </CardGrid>
 
@@ -32,63 +33,74 @@ Lumo Optimized includes over 50 carefully selected mods organized into four cate
 
 ### Performance
 
-| Mod             | Description                            |
-| --------------- | -------------------------------------- |
-| Sodium          | Modern rendering engine                |
-| Lithium         | Game logic optimizations               |
-| FerriteCore     | Memory usage optimizations             |
-| ImmediatelyFast | Immediate mode rendering optimizations |
-| Entity Culling  | Skip rendering hidden entities         |
-| More Culling    | Additional culling optimizations       |
-| Dynamic FPS     | Reduce FPS when game is in background  |
+| Mod                     | Description                                          |
+| ----------------------- | ---------------------------------------------------- |
+| Sodium                  | Modern rendering engine                              |
+| Lithium                 | Game logic optimizations                             |
+| FerriteCore             | Memory usage optimizations                           |
+| ModernFix-mVUS          | Load time and memory fixes (ModernFix fork)          |
+| ImmediatelyFast         | Immediate mode rendering optimizations               |
+| Better Block Entities   | Faster block entity rendering                        |
+| Entity Culling          | Skip rendering hidden entities                       |
+| More Culling            | Additional culling optimizations                     |
+| Dynamic FPS             | Reduce FPS when the game is in the background        |
+| Language Reload         | Faster language loading with fallbacks               |
+| Remove Reloading Screen | Load resource packs in the background                |
+| FastQuit                | Return to the title screen while the world saves     |
+| Ixeris                  | Buffered raw input and threaded event polling        |
 
 ### Visual Enhancements
 
-| Mod                     | Description                                         |
-| ----------------------- | --------------------------------------------------- |
-| Iris Shaders            | Shader support                                      |
-| Voxy                    | Extended view distance with LODs (up to 10x faster) |
-| Continuity              | Connected textures                                  |
-| BetterGrassify          | Better grass rendering                              |
-| Entity Model Features   | Custom entity models                                |
-| Entity Texture Features | Custom entity textures                              |
-| Fancy Door Animations   | Animated door opening                               |
-| OptiGUI                 | Custom GUI textures                                 |
-| Puzzle                  | OptiFine resource pack features                     |
-| Capes                   | Show player capes                                   |
+| Mod                        | Description                                       |
+| -------------------------- | ------------------------------------------------- |
+| Distant Horizons           | Level of Detail (LOD) terrain beyond render distance |
+| Iris Shaders               | Shader support (Photon included, off by default)  |
+| LambDynamicLights          | Dynamic lighting                                  |
+| Continuity                 | Connected textures                                |
+| BetterGrassify             | Better grass rendering                            |
+| Sodium Shadowy Path Blocks | Vanilla-like smooth lighting on non-full blocks   |
+| Entity Model Features      | Custom entity models                              |
+| Entity Texture Features    | Custom entity textures                            |
+| OptiGUI                    | Custom GUI textures                               |
+| Puzzle                     | OptiFine-alternative resource pack features       |
+| Polytone                   | Resource pack colormaps, block colors and sounds  |
+| Skyboxify                  | OptiFine-format custom skies                      |
+| Animatica Refabricated     | OptiFine-format animated textures                 |
+| Cape Provider              | Capes from various providers                      |
 
 ### Quality of Life
 
-| Mod                     | Description                      |
-| ----------------------- | -------------------------------- |
-| Mod Menu                | In-game mod configuration        |
-| Sodium Extra            | Additional Sodium options        |
-| Reese's Sodium Options  | Better options menu layout       |
-| Jade                    | Block/entity information overlay |
-| Xaero's Minimap         | In-game minimap                  |
-| Xaero's World Map       | Full world map                   |
-| AppleSkin               | Food/saturation visualization    |
-| Inventory Profiles Next | Inventory sorting & management   |
-| Nature's Compass        | Find biomes easily               |
-| Controlify              | Controller support               |
-| Zoomify                 | Zoom functionality               |
-| Better Mount HUD        | Improved mount interface         |
-| Smooth Scroll           | Smooth scrolling in menus        |
-| Smooth GUI              | Smooth GUI animations            |
-| Cubes Without Borders   | Borderless windowed mode         |
-| Paginated Advancements  | Better advancement screen        |
+| Mod                     | Description                                |
+| ----------------------- | ------------------------------------------ |
+| Mod Menu                | In-game mod configuration                  |
+| Sodium Extra            | Additional Sodium options                  |
+| Reese's Sodium Options  | Better options menu layout                 |
+| Xaero's Minimap         | In-game minimap with waypoints             |
+| Inventory Profiles Next | Inventory sorting & management             |
+| Nature's Compass        | Find biomes easily                         |
+| Controlify              | Controller support                         |
+| Zoomify                 | Zoom functionality                         |
+| Better Mount HUD        | Improved HUD while riding                  |
+| Smooth Scrolling        | Smooth scrolling in menus, chat and hotbar |
+| Cubes Without Borders   | Borderless fullscreen window               |
+| Paginated Advancements  | Better advancement screen                  |
+| More Chat History       | Longer chat history                        |
+| Renice Shot             | High-resolution screenshots (F9 for 4K)    |
+| Main Menu Credits       | Information on the title screen            |
+| Debugify                | Fixes vanilla bugs                         |
 
 ### Utilities
 
-| Mod                 | Description             |
-| ------------------- | ----------------------- |
-| Simple Voice Chat   | Proximity voice chat    |
-| Traveler's Backpack | Extra portable storage  |
-| WorldEdit CUI       | WorldEdit visualization |
-| No Chat Reports     | Disable chat reporting  |
-| Crash Assistant     | Better crash reports    |
-| spark               | Performance profiler    |
-| CraftPresence       | Discord Rich Presence   |
+| Mod                 | Description                                        |
+| ------------------- | -------------------------------------------------- |
+| Simple Voice Chat   | Proximity voice chat                               |
+| e4mc                | Open a LAN world to anyone, anywhere               |
+| Traveler's Backpack | Extra portable storage                             |
+| WorldEdit CUI       | WorldEdit visualization                            |
+| No Chat Reports     | Disable chat reporting                             |
+| CraftPresence       | Discord Rich Presence                              |
+| Crash Assistant     | Better crash reports                               |
+| Config Manager      | Ships default configs without overwriting yours    |
 
 ### Libraries & APIs
 
@@ -96,32 +108,33 @@ These are required dependencies for other mods:
 
 - Fabric API
 - Fabric Language Kotlin
-- Cloth Config
+- Cloth Config API
 - YACL (Yet Another Config Lib)
-- MidnightLib
-- Puzzles Lib
-- Cardinal Components API
-- LibIPN
+- libIPN
 - UniLib
 - Forge Config API Port
-- Placeholder API
+- Text Placeholder API
+
+<Aside>
+  MidnightLib is no longer a separate mod: it is bundled inside Puzzle.
+</Aside>
 
 ## Resource Packs
 
 These are included and enabled by default:
 
-| Pack             | Description                   |
-| ---------------- | ----------------------------- |
-| Fresh Animations | Mob animation overhaul        |
-| Fresh Moves      | Player animation improvements |
-| Better Leaves    | Improved leaf textures        |
-| Low On Fire      | Less obtrusive fire overlay   |
+| Pack                   | Version     | Description                     |
+| ---------------------- | ----------- | ------------------------------- |
+| Better Leaves          | 9.6         | Improved leaf textures          |
+| Fresh Animations       | 1.11.2      | Mob animation overhaul          |
+| Low On Fire            | 26.2 build  | Less obtrusive fire overlay     |
+| Continuity packs       | Built in    | Connected textures              |
 
 ## Shader Packs
 
-| Shader         | Description                                                            |
-| -------------- | ---------------------------------------------------------------------- |
-| Photon Shaders | Gameplay-focused shaders with Voxy compatibility (disabled by default) |
+| Shader         | Description                                                   |
+| -------------- | ------------------------------------------------------------- |
+| Photon Shaders | v1.4, disabled by default; press **K** to toggle shaders      |
 
 ## Mod Configuration
 
@@ -132,4 +145,4 @@ All mods can be configured through **Mod Menu**:
 3. Find the mod you want to configure
 4. Click the settings icon (gear) next to it
 
-Most mods also respect the pre-configured defaults from YOSBR, so you don't need to change anything unless you want to customize your experience.
+The pack's defaults live in `config/modpack_defaults/`. Config Manager applies them only to config files that don't exist yet, so you don't need to change anything unless you want to, and your changes are never overwritten.

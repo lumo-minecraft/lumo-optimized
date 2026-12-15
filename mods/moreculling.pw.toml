@@ -1,16 +1,17 @@
-filename = 'moreculling-fabric-1.21.8-1.4.0-beta.2.jar'
+filename = 'moreculling-fabric-26.2-1.8.1.jar'
 name = 'More Culling'
 side = 'client'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '1.21.6', '1.21.7', '1.21.8' ]
-x-prismlauncher-release-type = 'beta'
+x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.1'
 
 [download]
-hash = '8c429895fa268c611f6421b8fb744857eba56ce178949e503682dccd29c6e85246824df061fd475cb449f6173c01e65c8aecef25b0a24b98e5b0667a80afc041'
+hash = '9c331ba5f2ce9c322c41aa577f1029f3420d5507d0d942aadbb43fb9bd82e7da6f72e3a0b26c4ad96394669a99a7feb512b5119b3095fde2e0a437bf68c08b40'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/51shyZVL/versions/ivOsScf8/moreculling-fabric-1.21.8-1.4.0-beta.2.jar'
+url = 'https://cdn.modrinth.com/data/51shyZVL/versions/D5oVCouK/moreculling-fabric-26.2-1.8.1.jar'
 
 [update.modrinth]
 mod-id = '51shyZVL'
-version = 'ivOsScf8'
+version = 'D5oVCouK'

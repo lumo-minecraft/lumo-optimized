@@ -1,16 +1,17 @@
-filename = 'InventoryProfilesNext-fabric-1.21.6-2.2.1.jar'
+filename = 'InventoryProfilesNext-fabric-26.2-2.3.9.jar'
 name = 'Inventory Profiles Next'
 side = 'client'
 x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-26.2-2.3.9'
 
 [download]
-hash = '991da97922dad9acec3b09242f52467a53f677d032e34b4fd75356bae87529ed3c4c2592dde04c862210051bd966b8b855ec465a77c82202667b22176f1ea77e'
+hash = '842741de5e53aa88bf5088ea2c5f24cd2a391a62f1ade0c9829664c9aff79900c9d2d66e429b03e4a148fefff3bfff4f979a9cc29e2c2691029d3cb7f396e297'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/O7RBXm3n/versions/YJerI3me/InventoryProfilesNext-fabric-1.21.6-2.2.1.jar'
+url = 'https://cdn.modrinth.com/data/O7RBXm3n/versions/zYJO8BXA/InventoryProfilesNext-fabric-26.2-2.3.9.jar'
 
 [update.modrinth]
 mod-id = 'O7RBXm3n'
-version = 'YJerI3me'
+version = 'zYJO8BXA'

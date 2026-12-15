@@ -1,16 +1,17 @@
-filename = 'BetterGrassify-1.8.2+fabric.1.21.10.jar'
+filename = 'BetterGrassify-1.8.7+fabric.26.2.jar'
 name = 'BetterGrassify'
 side = 'client'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '1.21.10', '1.21.6', '1.21.7', '1.21.8', '1.21.9' ]
+x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.7+fabric.26.2'
 
 [download]
-hash = 'ad43e7a3040b3f103cae28e3f2067a7954419764231ac587baeb7352bd50b7371303abe1de420df42822695ee4ffc3eacb333b5995cfaa828ba2892506ab4255'
+hash = '7b70e796cea2ee57a6022108092517b6aa39d5a19b8da1de26685ae53b8fbb4717cd91ee1d232c54efa8e210ebe9b760d3dab79bf9a5fdb5ae75d97b461a1fab'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/m5T5xmUy/versions/2C7y66BK/BetterGrassify-1.8.2%2Bfabric.1.21.10.jar'
+url = 'https://cdn.modrinth.com/data/m5T5xmUy/versions/r4yqxYQl/BetterGrassify-1.8.7%2Bfabric.26.2.jar'
 
 [update.modrinth]
 mod-id = 'm5T5xmUy'
-version = '2C7y66BK'
+version = 'r4yqxYQl'

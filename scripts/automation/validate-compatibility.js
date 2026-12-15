@@ -98,6 +98,17 @@ async function main() {
               // Check if required dependency is present
               const depInstalled = allMods.some(m => m.projectId === dep.project_id);
 
+              if (!depInstalled && (version.loaders || []).some(l => l !== 'fabric')) {
+                // Multi-loader jars list the dependencies of every loader they support.
+                // A dependency with no Fabric build for this Minecraft version belongs
+                // to another loader (e.g. Zoomify needs kotlin-lang-forge only on NeoForge).
+                const fabricBuilds = await modrinthAPI.getProjectVersions(dep.project_id, [packMeta.mcVersion], ['fabric']);
+                if (!fabricBuilds || fabricBuilds.length === 0) {
+                  console.log(`  ℹ️  ${mod.name}: skipping ${dep.project_id}, required only by a non-Fabric loader`);
+                  continue;
+                }
+              }
+
               if (!depInstalled) {
                 const issue = `${mod.name}: Missing required dependency ${dep.project_id}`;
                 results.dependencyValidation.issues.push(issue);

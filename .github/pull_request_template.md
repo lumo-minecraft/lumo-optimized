@@ -49,7 +49,7 @@
 - [ ] I have tested these changes
 - [ ] I have updated the documentation (if needed)
 - [ ] My changes follow the modpack's focus (performance + quality-of-life)
-- [ ] I have verified compatibility with Minecraft 1.21.x
+- [ ] I have verified compatibility with Minecraft 26.2
 - [ ] All new mods are properly licensed for distribution
 
 ## Additional Notes

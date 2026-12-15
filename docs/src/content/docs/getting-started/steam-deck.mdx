@@ -47,12 +47,12 @@ After installing, adjust these settings for optimal Steam Deck performance:
 
 <Steps>
   1. Open Prism Launcher from the app menu 2. On first launch, select your
-  language 3. Select **Java 21** when prompted (or let it auto-detect) 4. Set
+  language 3. Let Prism download Java when prompted (Java 25 is needed) 4. Set
   memory allocation to **4096 MB** (4 GB) 5. Complete the setup wizard
 </Steps>
 
 <Aside type="caution">
-  Make sure to select Java 21 or higher. Minecraft 1.21+ requires it!
+  Minecraft 26.2 requires Java 25. Prism Launcher downloads it automatically.
 </Aside>
 
 ### Step 4: Download Lumo Optimized
@@ -60,13 +60,8 @@ After installing, adjust these settings for optimal Steam Deck performance:
 <Steps>
   1. Open a web browser (Firefox is pre-installed) 2. Go to [GitHub
   Releases](https://github.com/lumo-minecraft/lumo-optimized/releases/latest)
-  3. Download the `.mrpack` file for your Minecraft version 4. Save to your
-  Downloads folder
+  3. Download the `.mrpack` file 4. Save to your Downloads folder
 </Steps>
-
-<Aside type="tip">
-  Choose your Minecraft version: **v*** for 1.21.8 (latest), **mc1.21-v*** for 1.21.3-1.21.7, or **mc1.20-v*** for 1.20.x
-</Aside>
 
 ### Step 5: Import the Modpack
 
@@ -97,7 +92,7 @@ Now you can launch Minecraft from Gaming Mode!
 
 ## Controller Layout
 
-The Steam Deck Edition uses **Controlify** for native controller support:
+Lumo Optimized uses **Controlify** for native controller support:
 
 | Button      | Action                 |
 | ----------- | ---------------------- |
@@ -138,12 +133,11 @@ If you want to enable shaders:
 
 <Steps>
   1. Options → Video Settings → Shader Packs 2. Select **Photon Shaders** 3.
-  Click **Shader Settings** 4. Choose **Potato** or **Low** preset 5. Click
-  Apply
+  Click **Apply** 4. Lower the heaviest options in **Shader Settings** if needed
 </Steps>
 
 <Aside type="caution">
-  Shaders will significantly reduce battery life (2-3 hours vs 4-5 hours).
+  Shaders are heavier than the default setup and will reduce battery life.
 </Aside>
 
 ### 40Hz Mode
@@ -161,7 +155,7 @@ Then in-game, change max FPS to 40 in Video Settings.
 
 ### Game Won't Launch
 
-1. Verify Java 21 is installed in Prism Launcher settings
+1. Verify Java 25 is selected in Prism Launcher settings
 2. Check memory allocation is at least 4 GB
 3. Try launching from Desktop Mode first
 
@@ -175,7 +169,7 @@ Then in-game, change max FPS to 40 in Video Settings.
 
 1. Lower render distance to 8 chunks
 2. Disable shaders if enabled
-3. Check Voxy render distance settings
+3. Lower the Distant Horizons LOD render radius
 4. Ensure no background apps are running
 
 ### Game Too Small/Large
@@ -197,7 +191,7 @@ After launching, adjust these settings for best performance:
 | Shaders             | Disabled (or Low) | Video Settings → Shader Packs |
 | GUI Scale           | 3                 | Video Settings |
 | Controller          | Enable Controlify | Mod Menu |
-| Voxy Quality        | Low               | Mod Menu → Voxy
+| LOD Render Radius   | Lower than 128    | Mod Menu → Distant Horizons |
 
 ## Recommended Accessories
 

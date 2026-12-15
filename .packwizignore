@@ -24,3 +24,6 @@
 /.build/
 /.update-cache/
 /validation-results.json
+
+# CI tooling, read by scripts/automation; not part of the pack.
+/config/automation/
