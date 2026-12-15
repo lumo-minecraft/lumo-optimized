@@ -106,5 +106,5 @@ jobs:
           gh pr merge "$PR_NUMBER" \
             --repo "$GITHUB_REPOSITORY" \
             --auto \
-            --merge \
+            --squash \
             --delete-branch
