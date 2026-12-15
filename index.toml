@@ -54,7 +54,7 @@ hash = "17225e085e6759210cec7e829e00c8c90f9c5d38714835cb5da9c98398842f7d"
 
 [[files]]
 file = "config/modpack_defaults/config/iris.properties"
-hash = "dc5499ac079b35740111c817f88c61e1dde6c4a8d54a62d92ace5c7a90df3120"
+hash = "7d8965d59056806c0ff521cae442a4fa89b1f2032dd812119fb3875bddfa4a77"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -103,6 +103,10 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 [[files]]
 file = "config/modpack_defaults/options.txt"
 hash = "62c671813f4955d349611c5cf03c250731e3f3750c0f3881d8342e2cf79f353d"
+
+[[files]]
+file = "config/modpack_defaults/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
+hash = "afdf6aa5668c1e9d5f38d268a89cd05e2725453b10c4b22260ae00f59f04da21"
 
 [[files]]
 file = "icon.png"
@@ -423,6 +427,6 @@ hash = "0ce41000cbbb72e9c03ae3738500aae1056f1102ddc4e5a46784ec18cabf6ca7"
 metafile = true
 
 [[files]]
-file = "shaderpacks/photon-shader.pw.toml"
-hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
 metafile = true

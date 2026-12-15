@@ -5,7 +5,7 @@ description: Configure and customize shaders in Lumo Optimized
 
 import { Aside, Steps } from "@astrojs/starlight/components";
 
-Lumo Optimized includes Iris Shaders with Photon Shaders v1.4 pre-installed. Shaders are **disabled by default**: they are optional and heavier than the default setup. This guide covers how to enable and configure them.
+Lumo Optimized includes Iris Shaders with Complementary Shaders - Unbound r5.10.1 pre-installed. Shaders are **disabled by default**: they are optional and heavier than the default setup. This guide covers how to enable and configure them.
 
 ## Enabling Shaders
 
@@ -14,7 +14,7 @@ Press **K** to toggle shaders on and off. To pick the shader pack:
 <Steps>
   1. Open **Options** → **Video Settings**
   2. Click **Shader Packs**
-  3. Select **Photon Shaders** from the list
+  3. Select **ComplementaryUnbound_r5.10.1.zip** from the list
   4. Click **Apply**
   5. Wait for shaders to compile (first time only)
 </Steps>
@@ -24,9 +24,11 @@ Press **K** to toggle shaders on and off. To pick the shader pack:
   shader pack.
 </Aside>
 
-## Photon Shaders
+## Complementary Unbound
 
-Photon is a gameplay-focused shader pack with semi-realistic visuals.
+Complementary Unbound is a semi-realistic shader pack that works with Iris and Distant Horizons.
+
+Lumo Optimized ships lighter defaults for it: the lowest shadow quality, a 96-block shadow distance, no entity shadows, no light shafts and low block reflections. You can raise them in **Shader Pack Settings**.
 
 ### Features
 
@@ -57,11 +59,9 @@ Access shader settings: **Shader Packs** → **Shader Pack Settings**
 
 ## Shaders and Distant Horizons
 
-<Aside type="caution">
-  Photon together with Distant Horizons has not been tested on Minecraft 26.2.
-  If you see visual problems or crashes with both enabled, press **K** to turn
-  shaders off.
-</Aside>
+Complementary Unbound renders Distant Horizons LODs with shaders on. This was tested on Minecraft 26.2 on an Apple M2 MacBook Air: the world loaded with both enabled and no Distant Horizons errors.
+
+If you see visual problems or your FPS drops too far, press **K** to turn shaders off.
 
 ## Adding More Shaders
 

@@ -22,7 +22,7 @@ A performance-focused Fabric modpack optimized for low-end devices, integrated g
 - **Optimized for Low-End Hardware**: Integrated GPU, <8GB RAM
 - **Performance Defaults**: Render distance 8, 60 FPS cap with VSync, reduced particles, 15 FPS when the window is unfocused
 - **Distant Horizons LODs**: See far beyond your render distance (128-chunk LOD radius by default)
-- **Optional Shaders**: Iris with Photon Shaders included, off by default (press **K** to toggle)
+- **Optional Shaders**: Iris with Complementary Unbound included, off by default (press **K** to toggle)
 - **Essential QoL Mods**: Minimap, inventory sorting, backpacks, voice chat, and more
 - **Your Settings Stay Yours**: Config Manager only fills in configs you don't have yet
 
@@ -108,7 +108,7 @@ Add a `RELEASE_PLEASE_TOKEN` repository secret only if release PRs need normal C
 ### Visual Enhancements
 
 - Distant Horizons - Level of Detail (LOD) terrain far beyond your render distance
-- Iris Shaders - Shader support (includes Photon Shaders, off by default)
+- Iris Shaders - Shader support (includes Complementary Unbound, off by default)
 - LambDynamicLights - Dynamic lighting from held and dropped light sources
 - Continuity - Connected textures
 - BetterGrassify - Better grass rendering
@@ -164,7 +164,7 @@ Add a `RELEASE_PLEASE_TOKEN` repository secret only if release PRs need normal C
 
 ### Shaders (Included)
 
-- Photon Shaders (disabled by default, press **K** to toggle)
+- Complementary Shaders - Unbound r5.10.1 (disabled by default, press **K** to toggle)
 
 ## Requirements
 
