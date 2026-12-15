@@ -189,7 +189,7 @@ jobs:
           if [ "${{ vars.RELEASE_CREATOR_AUTO_MERGE }}" = "true" ]; then
             gh pr merge "$RELEASE_BRANCH" \
               --auto \
-              --merge \
+              --squash \
               --delete-branch
           fi
 
