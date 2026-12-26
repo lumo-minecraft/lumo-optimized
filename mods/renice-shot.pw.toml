@@ -1,17 +1,13 @@
-filename = 'renice-shot-1.2.1+mc26.2.jar'
-name = 'Renice Shot'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.2.1+mc26.2'
+name = "Renice Shot"
+filename = "renice-shot-1.2.2+mc26.2.jar"
+side = "client"
 
 [download]
-hash = '17b28765fa2e32b9b742208cbfb1dffeada014f96e8c85808b4bc45561e6ba68b9ecb8f35ef6621c0bdcaa26bfe0adf3a84a6704b9f82a9967fb1d4229b3da64'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/ZDCwiIc3/versions/roOTvshj/renice-shot-1.2.1%2Bmc26.2.jar'
+url = "https://cdn.modrinth.com/data/ZDCwiIc3/versions/TzBXFPsU/renice-shot-1.2.2%2Bmc26.2.jar"
+hash-format = "sha512"
+hash = "e3b603c03a7cf6b220ff877e9900a37c3c6e7c4aaba90ffd6da42577ceedf8d4ec0efad6696bb3a2da024ee39050c9732aba41d837889aec8bbec1fac0f19deb"
 
+[update]
 [update.modrinth]
-mod-id = 'ZDCwiIc3'
-version = 'roOTvshj'
+mod-id = "ZDCwiIc3"
+version = "TzBXFPsU"

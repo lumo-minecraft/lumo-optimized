@@ -1,17 +1,13 @@
-filename = 'modernfix-5.27.19-build.2.jar'
-name = 'ModernFix-mVUS'
-side = 'both'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '5.27.19-build.2'
+name = "ModernFix-mVUS"
+filename = "modernfix-fabric-5.29.1-build.2+mc26.2.jar"
+side = "both"
 
 [download]
-hash = '75b1aecabdb13fb61969d730c328cfc102b1c50fa9620c60b8433d830a19b2d2bea32aca48ca4934b1be98f8a6fb5bde0039efd273b47bd05da40a87efce36ac'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/TjSm1wrD/versions/50uUra83/modernfix-5.27.19-build.2.jar'
+url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/Z67ZNR4L/modernfix-fabric-5.29.1-build.2%2Bmc26.2.jar"
+hash-format = "sha512"
+hash = "c90374099c173232af70f728e7dc6525afb8c644522c948af84ffa471d5a6cff877ec8eb6eeee288f873bfdb8480ea63c64f63eb5cf9fb70726a8d77a7214464"
 
+[update]
 [update.modrinth]
-mod-id = 'TjSm1wrD'
-version = '50uUra83'
+mod-id = "TjSm1wrD"
+version = "Z67ZNR4L"
