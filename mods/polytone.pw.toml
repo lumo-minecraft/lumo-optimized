@@ -1,17 +1,13 @@
-filename = 'polytone-26.2-6.8.6-fabric.jar'
-name = 'Polytone'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '26.2-6.8.6'
+name = "Polytone"
+filename = "polytone-26.2-6.11.2-fabric.jar"
+side = "client"
 
 [download]
-hash = 'c00da4ede96e332fcfe2d47bba907eead3731fb33692afc98ef49108e0eaa822e07a2c9e6a3c4d0effa5fd791ee801f21335993c3afa94d7e70d85ef302af9b4'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/3qAYkBMB/versions/nGj7e92E/polytone-26.2-6.8.6-fabric.jar'
+url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/oABTinWK/polytone-26.2-6.11.2-fabric.jar"
+hash-format = "sha512"
+hash = "522ee357faaf5375f79bdbc8010ababe3596cf7fd2487c24b2c6e7c593860b4b45c6782cd3d7061c34da0544461eaec2f4b0c54873593a0cb1d6c02665ae0c26"
 
+[update]
 [update.modrinth]
-mod-id = '3qAYkBMB'
-version = 'nGj7e92E'
+mod-id = "3qAYkBMB"
+version = "oABTinWK"

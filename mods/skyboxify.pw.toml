@@ -1,17 +1,13 @@
-filename = 'skyboxify-3.4+26.2-fabric.jar'
-name = 'Skyboxify'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.4'
+name = "Skyboxify"
+filename = "skyboxify-3.6.3+26.2-fabric.jar"
+side = "client"
 
 [download]
-hash = '40224f6cddb4f63f16c39ff054321417747ecf78599351bd18916c4f959d6c8275c9a8dd36fe60fecd1984d3dfb1bc6fed0966267e637dd58e6a528edf6d9367'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/DWuwk8aA/versions/XPGqw2i5/skyboxify-3.4%2B26.2-fabric.jar'
+url = "https://cdn.modrinth.com/data/DWuwk8aA/versions/cuJFR79L/skyboxify-3.6.3%2B26.2-fabric.jar"
+hash-format = "sha512"
+hash = "a81163c37dc627cedd2a26054b2556ca19c6ebf35828101c0def382554c64130edaff120c6ec7af1ff5849af32c038f7a25b6fe1286ad439ca96f18d44906e35"
 
+[update]
 [update.modrinth]
-mod-id = 'DWuwk8aA'
-version = 'XPGqw2i5'
+mod-id = "DWuwk8aA"
+version = "cuJFR79L"
