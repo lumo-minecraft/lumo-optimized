@@ -1,17 +1,13 @@
-filename = 'entity_texture_features-7.2.6-26.2-fabric.jar'
-name = '[ETF] Entity Texture Features'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
-x-prismlauncher-mc-versions = [ '26.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '7.2.6-fabric-26.2'
+name = "[ETF] Entity Texture Features"
+filename = "entity_texture_features-7.2.11-26.2-fabric.jar"
+side = "client"
 
 [download]
-hash = '34a8365d78cd81cb3d268c4e8d702bb3fb3eeab4b9ea96c798d9f45772110a169a6e37856990eb50a8018e68b6708f2147ce0971a1988007519674e697909ce6'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/BVzZfTc1/versions/p667cMa5/entity_texture_features-7.2.6-26.2-fabric.jar'
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/CxBQGKxA/entity_texture_features-7.2.11-26.2-fabric.jar"
+hash-format = "sha512"
+hash = "4ee04e79f716f2d98d3719273e56d1a21029c408ef0e0b164fdc45e420fd66cf617fbafd4cf36b4c4187f82e3336455881e4ea3e9a2eea4d7c5261dd1944a0ab"
 
+[update]
 [update.modrinth]
-mod-id = 'BVzZfTc1'
-version = 'p667cMa5'
+mod-id = "BVzZfTc1"
+version = "CxBQGKxA"

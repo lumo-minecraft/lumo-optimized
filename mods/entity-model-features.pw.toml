@@ -1,17 +1,13 @@
-filename = 'entity_model_features-3.3.12-26.2-fabric.jar'
-name = '[EMF] Entity Model Features'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric', 'quilt' ]
-x-prismlauncher-mc-versions = [ '26.2' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.3.12-fabric-26.2'
+name = "[EMF] Entity Model Features"
+filename = "entity_model_features-3.3.17-26.2-fabric.jar"
+side = "client"
 
 [download]
-hash = '538944a63c2dab5f39d2468a7c977f65c45ed536b8214976dab5a30cc944879fa0bfc3f960233031e4b80f6940edb71edacd17e8949cca7e3ff6bcdf097870ff'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/4I1XuqiY/versions/hyDf8pNd/entity_model_features-3.3.12-26.2-fabric.jar'
+url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/FYTQC7OW/entity_model_features-3.3.17-26.2-fabric.jar"
+hash-format = "sha512"
+hash = "ccbe5bd453342ba8072817493de27ecff0173f780b11b7a66028d5a3ce6c3217147a5fd6efaa57b5160f751fd0b40dcfba38c2d0288a081634ce24cf26d68601"
 
+[update]
 [update.modrinth]
-mod-id = '4I1XuqiY'
-version = 'hyDf8pNd'
+mod-id = "4I1XuqiY"
+version = "FYTQC7OW"
